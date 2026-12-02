@@ -20,6 +20,6 @@ text{font-family:ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monosp
 <circle class="dt" cx="254" cy="176" r="3"/><text x="270" y="181">3D niche demos</text>
 <circle class="dt" cx="254" cy="204" r="3"/><text x="270" y="209">Cybersecurity course in a terminal</text>
 </g>
-<text x="250" y="244" font-size="13"><tspan class="am">&gt;</tspan><tspan class="ac"> open YOUR_PROJECT_URL</tspan></text>
+<text x="250" y="244" font-size="13"><tspan class="am">&gt;</tspan><tspan class="ac"> vonesec.space — coming soon</tspan></text>
 <rect class="ln" x=".5" y=".5" width="959" height="269" rx="14"/>
 </svg>
