@@ -21,11 +21,11 @@ text{font-family:ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monosp
 <linearGradient id="fd" x1="0" x2="1280" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset=".7" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>
 <mask id="fm"><rect width="1280" height="420" fill="url(#fd)"/></mask>
 <linearGradient id="sc" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#00e5d0" stop-opacity="0"/><stop offset=".5" stop-color="#00e5d0" stop-opacity=".09"/><stop offset="1" stop-color="#00e5d0" stop-opacity="0"/></linearGradient>
-<clipPath id="c0"><rect class="ty" style="transform-origin:62px 0;animation:ty 0.63s steps(21,end) 0.3s both" x="62" y="102" width="284" height="36"/></clipPath>
-<clipPath id="c1"><rect class="ty" style="transform-origin:62px 0;animation:ty 1.17s steps(39,end) 1.2s both" x="62" y="146" width="804" height="48"/></clipPath>
-<clipPath id="c2"><rect class="ty" style="transform-origin:62px 0;animation:ty 1.53s steps(51,end) 2.5s both" x="62" y="213" width="589" height="33"/></clipPath>
-<clipPath id="c3"><rect class="ty" style="transform-origin:62px 0;animation:ty 1.35s steps(45,end) 3.2s both" x="62" y="243" width="521" height="33"/></clipPath>
-<clipPath id="c4"><rect class="ty" style="transform-origin:62px 0;animation:ty 0.50s steps(15,end) 4.0s both" x="62" y="304" width="205" height="36"/></clipPath>
+<clipPath id="c0"><rect class="ty" style="transform-origin:62px 0;animation:ty 0.63s steps(21,end) 0.3s both" x="62" y="102" width="308" height="36"/></clipPath>
+<clipPath id="c1"><rect class="ty" style="transform-origin:62px 0;animation:ty 1.17s steps(39,end) 1.2s both" x="62" y="146" width="828" height="48"/></clipPath>
+<clipPath id="c2"><rect class="ty" style="transform-origin:62px 0;animation:ty 1.53s steps(51,end) 2.5s both" x="62" y="213" width="613" height="33"/></clipPath>
+<clipPath id="c3"><rect class="ty" style="transform-origin:62px 0;animation:ty 1.35s steps(45,end) 3.2s both" x="62" y="243" width="545" height="33"/></clipPath>
+<clipPath id="c4"><rect class="ty" style="transform-origin:62px 0;animation:ty 0.50s steps(15,end) 4.0s both" x="62" y="304" width="229" height="36"/></clipPath>
 </defs>
 <g clip-path="url(#card)">
 <rect class="bg" width="1280" height="420"/>
@@ -34,11 +34,11 @@ text{font-family:ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monosp
 <rect class="scan" y="-80" width="1280" height="80" fill="url(#sc)"/>
 <circle class="am" cx="68" cy="62" r="3.5"/>
 <text x="82" y="67" font-size="14" class="mu">~/vonesec/profile</text>
-<g clip-path="url(#c0)"><text x="64" y="128" font-size="22"><tspan class="ac">vonesec@lab</tspan><tspan class="mu">:~$</tspan><tspan class="tx"> whoami</tspan></text></g>
-<g clip-path="url(#c1)"><text x="64" y="184" font-size="34"><tspan class="tx b">Security <tspan class="ac">/</tspan> DevOps <tspan class="ac">/</tspan> Networking engineer</tspan></text></g>
-<g clip-path="url(#c2)"><text x="64" y="236" font-size="19"><tspan class="ac">&gt;</tspan><tspan class="mu"> builds security tools, automates infrastructure</tspan></text></g>
-<g clip-path="url(#c3)"><text x="64" y="266" font-size="19"><tspan class="ac">&gt;</tspan><tspan class="mu"> linux, networking, deployment environments</tspan></text></g>
-<g clip-path="url(#c4)"><text x="64" y="330" font-size="22"><tspan class="ac">vonesec@lab</tspan><tspan class="mu">:~$</tspan></text></g>
+<g clip-path="url(#c0)"><text x="64" y="128" font-size="22" textLength="278" lengthAdjust="spacingAndGlyphs"><tspan class="ac">vonesec@lab</tspan><tspan class="mu">:~$</tspan><tspan class="tx"> whoami</tspan></text></g>
+<g clip-path="url(#c1)"><text x="64" y="184" font-size="34" textLength="798" lengthAdjust="spacingAndGlyphs"><tspan class="tx b">Security <tspan class="ac">/</tspan> DevOps <tspan class="ac">/</tspan> Networking engineer</tspan></text></g>
+<g clip-path="url(#c2)"><text x="64" y="236" font-size="19" textLength="583" lengthAdjust="spacingAndGlyphs"><tspan class="ac">&gt;</tspan><tspan class="mu"> builds security tools, automates infrastructure</tspan></text></g>
+<g clip-path="url(#c3)"><text x="64" y="266" font-size="19" textLength="515" lengthAdjust="spacingAndGlyphs"><tspan class="ac">&gt;</tspan><tspan class="mu"> linux, networking, deployment environments</tspan></text></g>
+<g clip-path="url(#c4)"><text x="64" y="330" font-size="22" textLength="199" lengthAdjust="spacingAndGlyphs"><tspan class="ac">vonesec@lab</tspan><tspan class="mu">:~$</tspan></text></g>
 
 <rect class="cur ac" x="271" y="311" width="12" height="22"/>
 </g>
