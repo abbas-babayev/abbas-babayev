@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 612" width="960" height="612" role="img">
+<style>
+:root{--bg:#0a0e14;--panel:#0d121a;--chip:#111823;--line:#1f2937;--text:#f0f6fc;--muted:#8b949e;--acc:#00e5d0;--dot:#0abab5;--off:#f0f6fc;--offo:.14;--amber:#ffb43b}
+@media (prefers-color-scheme: light){:root{--bg:#f6f8fa;--panel:#ffffff;--chip:#eef2f6;--line:#d0d7de;--text:#0d1117;--muted:#57606a;--acc:#00706b;--dot:#0abab5;--off:#0d1117;--offo:.13;--amber:#d98a00}}
+text{font-family:ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.bg{fill:var(--bg)}.pn{fill:var(--panel)}.ch{fill:var(--chip)}.ln{stroke:var(--line);fill:none}
+.tx{fill:var(--text)}.mu{fill:var(--muted)}.ac{fill:var(--acc)}.dt{fill:var(--dot)}.of{fill:var(--off);opacity:var(--offo)}.am{fill:var(--amber)}
+.b{font-weight:700}
+
+@keyframes rise{from{opacity:0}to{opacity:1}}
+.row{animation:rise .6s ease-out both}
+@media (prefers-reduced-motion: reduce){.row{animation:none!important}}
+</style>
+<rect class="bg" width="960" height="612" rx="14"/>
+<text x="40" y="52" font-size="18"><tspan class="ac">vonesec@lab</tspan><tspan class="mu">:~$</tspan><tspan class="tx"> ls ~/stack</tspan></text>
+<text class="mu" x="920" y="52" font-size="13" text-anchor="end">5 groups, 36 tools</text>
+<g class="row" style="animation-delay:0.20s"><line class="ln" x1="40" x2="920" y1="92" y2="92" stroke-dasharray="1 5" stroke-linecap="round" stroke-width="2"/>
+<text class="tx b" x="40" y="128" font-size="16">Security &amp; Monitoring</text>
+<text class="mu" x="40" y="149" font-size="12">07 tools</text>
+<rect class="ch ln" x="270.0" y="110" width="112.3" height="28" rx="6"/><circle class="dt" cx="284.0" cy="124" r="3.2"/><text class="tx" x="296.0" y="128.5" font-size="13">Wazuh SIEM</text>
+<rect class="ch ln" x="390.3" y="110" width="81.0" height="28" rx="6"/><circle class="dt" cx="404.3" cy="124" r="3.2"/><text class="tx" x="416.3" y="128.5" font-size="13">Splunk</text>
+<rect class="ch ln" x="479.2" y="110" width="135.7" height="28" rx="6"/><circle class="dt" cx="493.2" cy="124" r="3.2"/><text class="tx" x="505.2" y="128.5" font-size="13">Elasticsearch</text>
+<rect class="ch ln" x="623.0" y="110" width="88.8" height="28" rx="6"/><circle class="dt" cx="637.0" cy="124" r="3.2"/><text class="tx" x="649.0" y="128.5" font-size="13">Grafana</text>
+<rect class="ch ln" x="719.7" y="110" width="112.3" height="28" rx="6"/><circle class="dt" cx="733.7" cy="124" r="3.2"/><text class="tx" x="745.7" y="128.5" font-size="13">Prometheus</text>
+<rect class="ch ln" x="840.0" y="110" width="65.3" height="28" rx="6"/><circle class="dt" cx="854.0" cy="124" r="3.2"/><text class="tx" x="866.0" y="128.5" font-size="13">Loki</text>
+<rect class="ch ln" x="270.0" y="148" width="104.4" height="28" rx="6"/><circle class="dt" cx="284.0" cy="162" r="3.2"/><text class="tx" x="296.0" y="166.5" font-size="13">Wireshark</text>
+</g>
+<g class="row" style="animation-delay:0.35s"><line class="ln" x1="40" x2="920" y1="198" y2="198" stroke-dasharray="1 5" stroke-linecap="round" stroke-width="2"/>
+<text class="tx b" x="40" y="234" font-size="16">Network &amp; Infra</text>
+<text class="mu" x="40" y="255" font-size="12">07 tools</text>
+<rect class="ch ln" x="270.0" y="216" width="261.0" height="28" rx="6"/><circle class="dt" cx="284.0" cy="230" r="3.2"/><text class="tx" x="296.0" y="234.5" font-size="13">Linux (Ubuntu, Debian, Rocky)</text>
+<rect class="ch ln" x="539.0" y="216" width="73.1" height="28" rx="6"/><circle class="dt" cx="553.0" cy="230" r="3.2"/><text class="tx" x="565.0" y="234.5" font-size="13">Cisco</text>
+<rect class="ch ln" x="620.1" y="216" width="104.4" height="28" rx="6"/><circle class="dt" cx="634.1" cy="230" r="3.2"/><text class="tx" x="646.1" y="234.5" font-size="13">WireGuard</text>
+<rect class="ch ln" x="732.5" y="216" width="104.4" height="28" rx="6"/><circle class="dt" cx="746.5" cy="230" r="3.2"/><text class="tx" x="758.5" y="234.5" font-size="13">Tailscale</text>
+<rect class="ch ln" x="845.0" y="216" width="73.1" height="28" rx="6"/><circle class="dt" cx="859.0" cy="230" r="3.2"/><text class="tx" x="871.0" y="234.5" font-size="13">Nginx</text>
+<rect class="ch ln" x="270.0" y="254" width="167.0" height="28" rx="6"/><circle class="dt" cx="284.0" cy="268" r="3.2"/><text class="tx" x="296.0" y="272.5" font-size="13">VLAN segmentation</text>
+<rect class="ch ln" x="445.0" y="254" width="57.5" height="28" rx="6"/><circle class="dt" cx="459.0" cy="268" r="3.2"/><text class="tx" x="471.0" y="272.5" font-size="13">Tor</text>
+</g>
+<g class="row" style="animation-delay:0.50s"><line class="ln" x1="40" x2="920" y1="304" y2="304" stroke-dasharray="1 5" stroke-linecap="round" stroke-width="2"/>
+<text class="tx b" x="40" y="340" font-size="16">Cloud &amp; Containers</text>
+<text class="mu" x="40" y="361" font-size="12">08 tools</text>
+<rect class="ch ln" x="270.0" y="322" width="81.0" height="28" rx="6"/><circle class="dt" cx="284.0" cy="336" r="3.2"/><text class="tx" x="296.0" y="340.5" font-size="13">Docker</text>
+<rect class="ch ln" x="359.0" y="322" width="112.3" height="28" rx="6"/><circle class="dt" cx="373.0" cy="336" r="3.2"/><text class="tx" x="385.0" y="340.5" font-size="13">Kubernetes</text>
+<rect class="ch ln" x="479.2" y="322" width="57.5" height="28" rx="6"/><circle class="dt" cx="493.2" cy="336" r="3.2"/><text class="tx" x="505.2" y="340.5" font-size="13">AWS</text>
+<rect class="ch ln" x="544.7" y="322" width="73.1" height="28" rx="6"/><circle class="dt" cx="558.7" cy="336" r="3.2"/><text class="tx" x="570.7" y="340.5" font-size="13">Azure</text>
+<rect class="ch ln" x="625.8" y="322" width="127.9" height="28" rx="6"/><circle class="dt" cx="639.8" cy="336" r="3.2"/><text class="tx" x="651.8" y="340.5" font-size="13">Google Cloud</text>
+<rect class="ch ln" x="761.7" y="322" width="112.3" height="28" rx="6"/><circle class="dt" cx="775.7" cy="336" r="3.2"/><text class="tx" x="787.7" y="340.5" font-size="13">Cloudflare</text>
+<rect class="ch ln" x="270.0" y="360" width="127.9" height="28" rx="6"/><circle class="dt" cx="284.0" cy="374" r="3.2"/><text class="tx" x="296.0" y="378.5" font-size="13">DigitalOcean</text>
+<rect class="ch ln" x="405.9" y="360" width="104.4" height="28" rx="6"/><circle class="dt" cx="419.9" cy="374" r="3.2"/><text class="tx" x="431.9" y="378.5" font-size="13">OpenStack</text>
+</g>
+<g class="row" style="animation-delay:0.65s"><line class="ln" x1="40" x2="920" y1="410" y2="410" stroke-dasharray="1 5" stroke-linecap="round" stroke-width="2"/>
+<text class="tx b" x="40" y="446" font-size="16">Automation &amp; Dev</text>
+<text class="mu" x="40" y="467" font-size="12">09 tools</text>
+<rect class="ch ln" x="270.0" y="428" width="81.0" height="28" rx="6"/><circle class="dt" cx="284.0" cy="442" r="3.2"/><text class="tx" x="296.0" y="446.5" font-size="13">Python</text>
+<rect class="ch ln" x="359.0" y="428" width="112.3" height="28" rx="6"/><circle class="dt" cx="373.0" cy="442" r="3.2"/><text class="tx" x="385.0" y="446.5" font-size="13">PowerShell</text>
+<rect class="ch ln" x="479.2" y="428" width="65.3" height="28" rx="6"/><circle class="dt" cx="493.2" cy="442" r="3.2"/><text class="tx" x="505.2" y="446.5" font-size="13">Bash</text>
+<rect class="ch ln" x="552.5" y="428" width="88.8" height="28" rx="6"/><circle class="dt" cx="566.5" cy="442" r="3.2"/><text class="tx" x="578.5" y="446.5" font-size="13">Ansible</text>
+<rect class="ch ln" x="649.3" y="428" width="57.5" height="28" rx="6"/><circle class="dt" cx="663.3" cy="442" r="3.2"/><text class="tx" x="675.3" y="446.5" font-size="13">Git</text>
+<rect class="ch ln" x="714.8" y="428" width="143.6" height="28" rx="6"/><circle class="dt" cx="728.8" cy="442" r="3.2"/><text class="tx" x="740.8" y="446.5" font-size="13">GitHub Actions</text>
+<rect class="ch ln" x="270.0" y="466" width="104.4" height="28" rx="6"/><circle class="dt" cx="284.0" cy="480" r="3.2"/><text class="tx" x="296.0" y="484.5" font-size="13">GitLab CI</text>
+<rect class="ch ln" x="382.4" y="466" width="88.8" height="28" rx="6"/><circle class="dt" cx="396.4" cy="480" r="3.2"/><text class="tx" x="408.4" y="484.5" font-size="13">Airflow</text>
+<rect class="ch ln" x="479.2" y="466" width="96.6" height="28" rx="6"/><circle class="dt" cx="493.2" cy="480" r="3.2"/><text class="tx" x="505.2" y="484.5" font-size="13">RabbitMQ</text>
+</g>
+<g class="row" style="animation-delay:0.80s"><line class="ln" x1="40" x2="920" y1="516" y2="516" stroke-dasharray="1 5" stroke-linecap="round" stroke-width="2"/>
+<text class="tx b" x="40" y="552" font-size="16">Data &amp; Home lab</text>
+<text class="mu" x="40" y="573" font-size="12">05 tools</text>
+<rect class="ch ln" x="270.0" y="534" width="73.1" height="28" rx="6"/><circle class="dt" cx="284.0" cy="548" r="3.2"/><text class="tx" x="296.0" y="552.5" font-size="13">MySQL</text>
+<rect class="ch ln" x="351.1" y="534" width="81.0" height="28" rx="6"/><circle class="dt" cx="365.1" cy="548" r="3.2"/><text class="tx" x="377.1" y="552.5" font-size="13">SQLite</text>
+<rect class="ch ln" x="440.1" y="534" width="143.6" height="28" rx="6"/><circle class="dt" cx="454.1" cy="548" r="3.2"/><text class="tx" x="466.1" y="552.5" font-size="13">Home Assistant</text>
+<rect class="ch ln" x="591.6" y="534" width="112.3" height="28" rx="6"/><circle class="dt" cx="605.6" cy="548" r="3.2"/><text class="tx" x="617.6" y="552.5" font-size="13">Homebridge</text>
+<rect class="ch ln" x="711.9" y="534" width="81.0" height="28" rx="6"/><circle class="dt" cx="725.9" cy="548" r="3.2"/><text class="tx" x="737.9" y="552.5" font-size="13">Zigbee</text>
+</g>
+
+<rect class="ln" x=".5" y=".5" width="959" height="611" rx="14"/>
+</svg>
